@@ -1,7 +1,7 @@
 ---
 layout: page
-title: About 
-description: About
+title: About
+description: About Tessa J. Wu, data and AI engineer
 photo: /images/IMG_9859.jpg
 ---
 
@@ -9,19 +9,29 @@ photo: /images/IMG_9859.jpg
 <img align="left" src="{{ page.photo }}" width="300">
 {% endif %} -->
 
-
 ## About Me
 
-Hi! My name is Tessa Wu, a current Solutions Engineer at Celonis. In simple terms, I work with Fortune 500 clients to analyze their business processes using process mining and identify inefficiencies that impact metrics such as cost savings, revenue generation, and overall process efficiency. From there, I help design solutions using applications, automations, and AI to improve their performance. I also act as a trusted advisor for our clients to help them continuously improve their processes to create value, contexualizing granular insights into high-level business impacts. 
+Hi, I'm Tessa. I'm a Data Analytics & AI Associate at Morgan Stanley, where I own audit and trading data products built on Snowflake and PostgreSQL, from the SQL and refresh pipelines through to the dashboards stakeholders use every day.
 
-I have a B.S in Data Science with a minors in Business Administration and Mathematics from Boston University. My professional experience, coursework, and projects have equipped me with a solid foundation in business, statistics, and computer science. With a strong understanding of data manipulation, statistical analysis, and predictive modeling, I am eager to combine my technical expertise with my passion for business and my love for global perspectives to drive forward-thinking data-drvien impacts.
-<br>
+Before that, I was an Associate Solutions Engineer at Celonis, working with Fortune 500 clients. I used process mining to find inefficiencies hurting cost, revenue, and efficiency, built the ETL and data models behind the analysis, and helped design solutions using applications, automations, and AI. I also acted as a trusted advisor, translating granular process data into business impact for client leadership. That work taught me to build data systems around the people who use them, and I want to keep doing that.
 
-Beyond my professional endeavors, I enjoy traveling and listening to music. Traveling for me is not just a hobby but a source of continuous learning and a way to gain a deeper appreciation for the world. I find a lot of joy in exploring new places and connecting with diverse cultures. This passion for diverse perspectives ultimately extends seamlessly into my professional experience in America, Europe, and Asia, providing me with unique insights into diverse business environments. Music serves as my second form of expression. I enjoy taking myself on walks with music which serves as my time to reflect. It’s something so simple yet incredibly gratifying for me to recharge. These activities keep me grounded and focused both in my personal and professional life. 
+I'm now looking for data engineering, analytics engineering, and AI engineering roles where I can build reliable data foundations and the systems that run on top of them, ideally close to the teams and customers who rely on them.
 
-## Technical Proficiency
-My journey in data science has given me a strong foundation in technical skills and data-driven decision-making. I have honed my programming abilities in languages like Python, SQL/PQL, and R, and am proficient in data visualization tools such as PowerBI and Tableau. I also have hands-on experience with data preprocessing, feature engineering, and building predictive models.
+## Background
 
-## Professional Aspirations
-As someone in their early careers, I want to leverage my data science background and skills to make a positive impact in the world. I envision myself in a forward-thinking organization that values development a global mindset. I believe that leveraging data in a global context can create profound impacts, and I’m eager to be a part of that.
+I earned a B.S. in Data Science from Boston University, with minors in Business Administration and Mathematics. My coursework and projects gave me a foundation in statistics, machine learning, and computer science, and my work experience across America, Europe, and Asia has given me a perspective on how businesses operate in different markets.
 
+## What I Work With
+
+- **Languages and databases:** Python, SQL, PostgreSQL, Snowflake
+- **Data and pipelines:** ETL, data modeling, Celonis (OLAP/PQL), Alteryx
+- **Analytics and BI:** Power BI, Tableau
+- **Machine learning:** PyTorch, TensorFlow, scikit-learn, NLP, computer vision
+
+I'm building out my engineering stack in public. You can follow my projects on the [home page](/) and on [GitHub](https://github.com/tessajwu).
+
+## Outside of Work
+
+I'm endlessly curious, and most of what I do outside of work comes back to learning. I love to travel because it's the fastest way I know to see how differently people live, think, and solve problems. I spend a lot of time in museums and art galleries, and I read widely, always with a book or two in progress. Music is my other outlet: I like to take walks with music on, which gives me time to reflect and recharge.
+
+Whether it's a new city, a new exhibit, or a new tool, I like to understand how things work and why they were made the way they were. That mindset is why I'm always building something, and why this site keeps growing.
