@@ -1,37 +1,105 @@
 ---
 layout: home
-title: Tessa Wu Portfolio
+title: Tessa J. Wu | Data Engineer
 nav_exclude: true
 permalink: index.html
+description: Data engineer building reliable pipelines, data models, and analytics systems for finance. Python, SQL, Snowflake, PostgreSQL.
 seo:
   type: Portfolio
-  name: Tessa Wu Portfolio
+  name: Tessa J. Wu
 ---
 
-# Introduction 
-This Portfolio is a compilation of all of my analytical projects (data science and business analytics) that I have done for academic and self-learning purposes. It also contains my technical proficiencies as well as an about me page.
+# Tessa J. Wu
 
-# Core Competencies
-**Methodologies:** Object-Oriented Programming, Machine Learning, Statistical Analysis, Big Data Analytics, Business Analytics, NLP, Project Management, Deep Learning
+**Engineer building data pipelines, analytics, and AI-powered systems for finance and enterprise teams.** <br>
+Data Engineering | Analytics Engineering | AI Engineering | Forward-Deployed Engineering
 
-**Languages:** Python (*Pandas, Numpy, Scikit-Learn, Scipy, Matplotlib, PyTorch, Tensorflow*), R (*Dplyr, Tidyr, Ggplot2*), SQL, Java, MATLAB, HTML, Rust, LaTeX
-
-**Tools:** PowerBI, Tableau, Microsoft Azure, Microsoft Office (Excel, PowerPoint, Word), GitHub, Slack, Jira, Trello	
-	
-# Projects
-
-| Project Title | Brief Overview |
-| --- | --- |
-| [Spare-It: Contamination Identification](https://github.com/BU-Spark/ml-spare-it-contamination/tree/main) | This project is in collaobration with Spare-It (client) that works towards automating the estimation of waste composition to leveraging data to improve waste management efficiency and sustainability. The objective is to recognize, count, and classify different material types visible in images of waste bins and be able to distinguish between compost, mixed recycling, and trash, and apply accurate sorting rules based on bin types. This model is designed to not only identify various materials but also to compute the waste composition, contamination rate, and missed opportunities for recycling. These metrics are crucial for enhancing waste management practices and reducing environmental impact.<br><br> **Skills:** Image Classification/Segmentation, Machine Learning, Deep Learning <br> **Tools:** Python (YOLOv8), Trello, Slack, GitHub, SCC Platform| 
-| [Hate Speech Classifcation](https://github.com/tessajwu/Hate-Speech-Classification) | This project aims to develop a robust speech classification system that incorporates sentiment analysis and topic classification capable of identifying hate speech and/or offensive language within textual data.This multifaceted approach seeks to not only pinpoint instances of negativity but also to understand the contextual nuances and potential societal implications, thereby contributing to the creation of safer and more informed online space. <br><br> **Skills:** Natural Language Processing (NLP), Machine Learning, Deep Learning <br> **Tools:** Python| 
-| [Investment for Climate Change](https://github.com/tessajwu/Investment_for_Climate_Change) | A participation in a Datathon hosted by Women In Data, this projects examines data in the Climate Risk Viewer to assess climate change vulnerabilities, focusing on projects on climate services and early warning systems, with the goal of identifying investments opportunities and gaps to strength climate resilience. <br><br> **Skills:** Natural Language Processing (NLP), Feature Engineering, Machine Learning <br> **Tools:** Python, Tableau, Canva|
-| [NBA Celtics Game Predictor](https://github.com/tessajwu/NBA_Celtics_PredictiveAnalysis) | This project capitalizes on the rise of sports analytics by focusing on the NBA Celtics game data from the 2018-2019 season to the 2021-2022 season to help identify key determinants that could potentially explain their recent success. <br><br> **Skills:** Business Analytics, Machine Learning, Data Visualization <br> **Tools:** Python, Canva|
-| [COVID-19 Policy Recomendation](https://github.com/tessajwu/Covid-19_Policy_Reccomendation) | This project explores data of COVID-19 across 10 different countries from January 2020 - March 2021, analyzing the global policies implemented by 10 representative countries to determine efficacy in keeping down Death and Cases growth rates of COVID-19, and recommends the three most effective policies at decreasing COVID-19 rates. <br><br> **Skills:** Cloud Computing, Data Engineering, Data Visualization <br> **Tools:** Microsoft Azure, SQL, Power BI  |
-| [SAT Scores vs. Family Income](https://github.com/tessajwu/SAT_Scores_vs_Income) | This project aims to provide some insight into how and why family income, rather than raw intelligence, may be the better predictor of SAT scores, and conversely, how SAT scores may be a better predictor of a student’s family income rather than intelligence.  <br><br> **Skills:** Statistical Analysis  <br> **Tools:** R, RStudio, Netlify, GitHub| 
-| [Airbnb Investment Analysis](https://github.com/tessajwu/AirBnb_Pricing) | This project aims to provide investment insights on Airbnb retntals in the Boston neighborhood by developing a model that calculates the princing of the rentals as well as the expected monthly profit to determine if it's worth it to purchase and rent out and Airbnb property. <br><br> **Skills:** Statistical Analysis, Regression Analysis  <br> **Tools:** Micorsoft Excel, Tableau| 
-| [Mutual Connections in Social Network](https://github.com/tessajwu/Mutual_Connection_in_Social_Network) | This project is a social network analysis that aims to analyze whether mutual connections correlate with the level of connections within a LinkedIn network. <br><br> **Skills:** Six Degrees of Freedom, Breadth First Search (BFS) <br> **Tools:** Rust, Python |
-| Loan Default Analysis | (*project still in progress*) |
+I turn messy source data into pipelines, analytics models, and dashboards that teams actually rely on, and I work directly with the people using them. At Morgan Stanley I own audit and trading data products on Snowflake and PostgreSQL; at Celonis I built ETL and data models for enterprise customers. Alongside my work, I build and publish data engineering, analytics engineering, and machine learning projects here.
 
 
+[GitHub](https://github.com/tessajwu) | [LinkedIn](http://linkedin.com/in/tessajwu/) | [Resume (PDF)](https://github.com/tessajwu/Tessa_Portfolio/blob/main/Tessa%20Wu%20Resume%20Analytics%20Engineer.pdf) | [Email](mailto:tessajwu@gmail.com)
+
+---
+
+# Experience
+
+### Data Analytics & AI Associate, Morgan Stanley
+*December 2025 to Present*
+
+- Owned and maintain 10+ Investment Management dashboards, from data sourcing and refresh pipelines to stakeholder delivery. Data comes from PostgreSQL and Snowflake.  
+- Build parametric trades and portfolio-style dashboards sourced from Snowflake and PostgreSQL. Replaced a once manual sample-based testing to automated full population testing. 
+- Architected and deployed an end-to-end AI-powered talent management platform, integrating structured enterprise skills data with AI agents to automate job description generation; replaced a 7 day manual process to 10 minutes and secured department-wide and firmwide buy-in. 
 
 
+### Associate Value Engineer, Celonis
+*September 2024 to October 2025*
+
+- Built ETL pipelines and OLAP data models for customer process-mining use cases. Processing up to millions of events per client; leveraged timestamp analysis to uncover previously unidentified process deviations.
+- Translated business questions into transformation logic and dashboards. Partnered with stakeholders across 5+ enterprise accounts to define and implement KPIs measuring cost, revenue, manual rework, and operational efficiency, supporting GTM analytics and contributing to $1.5M in renewals and $250K in expansion.
+- Developed 80+ interactive dashboards integrating ERP and CRM data into financial and operational reporting, contributing to a 50% increase in analytics adoption across client teams. 
+
+### Education
+**Boston University, May 2024** <br>
+B.S. in Data Science, Minors in Mathematics and Business Administration 
+
+---
+
+# Technical Skills
+
+**Languages:** Python (Pandas, NumPy, scikit-learn, PyTorch, TensorFlow), SQL <br>
+**Databases and warehouses:** Snowflake, PostgreSQL, Celonis EMS <br>
+**Data tools:** Alteryx, Power BI, Tableau, Microsoft Azure <br>
+**Engineering practices:** Git/GitHub, ETL design, data modeling, dashboard performance tuning <br>
+**ML and AI:** NLP, computer vision (YOLOv8), deep learning <br>
+**Also used:** R, Java, Rust
+
+---
+
+# Featured Projects
+
+### Spare-It: Waste Contamination Detection
+*Computer vision | Python, YOLOv8 | Client project with BU Spark*
+
+Built a computer vision pipeline that identifies, counts, and classifies materials in photos of waste bins (compost, recycling, trash), then calculates composition, contamination rate, and missed recycling opportunities for the client. [ADD: model accuracy or mAP, dataset size, one line on impact]
+
+[View on GitHub](https://github.com/BU-Spark/ml-spare-it-contamination/tree/main)
+
+<!--
+UNCOMMENT EACH PROJECT BELOW ONCE IT IS BUILT AND PUSHED TO GITHUB.
+Do not publish a card without a working repo and README.
+
+### End-to-End Data Pipeline
+*Data engineering | Python, Airflow, Docker, PostgreSQL/Snowflake*
+
+One-paragraph summary: source, orchestration, storage, data-quality checks, what it produces.
+
+[View on GitHub](LINK)
+
+### Analytics Engineering with dbt
+*dbt, SQL, PostgreSQL/Snowflake*
+
+Staging, intermediate, and mart layers with tests and generated docs.
+
+[View on GitHub](LINK) | [dbt docs](LINK)
+
+### LLM / RAG Application
+*AI engineering | Python*
+
+Retrieval-augmented app over a public corpus, with an evaluation harness.
+
+[View on GitHub](LINK)
+-->
+
+---
+
+# Earlier Projects
+
+Academic and self-directed work from my data science degree:
+
+- [Hate Speech Classification](https://github.com/tessajwu/Hate-Speech-Classification): NLP classification with sentiment analysis and topic modeling (Python)
+- [Investment for Climate Change](https://github.com/tessajwu/Investment_for_Climate_Change): Women in Data datathon; climate risk and investment gap analysis (Python, Tableau)
+- [COVID-19 Policy Recommendation](https://github.com/tessajwu/Covid-19_Policy_Reccomendation): cloud data pipeline and policy effectiveness analysis (Azure, SQL, Power BI)
+- [NBA Celtics Game Predictor](https://github.com/tessajwu/NBA_Celtics_PredictiveAnalysis): predictive modeling on four seasons of game data (Python)
+- [SAT Scores vs. Family Income](https://github.com/tessajwu/SAT_Scores_vs_Income): statistical analysis (R)
+- [Airbnb Investment Analysis](https://github.com/tessajwu/AirBnb_Pricing): pricing and profit regression model (Excel, Tableau)
+- [Mutual Connections in Social Network](https://github.com/tessajwu/Mutual_Connection_in_Social_Network): BFS graph analysis (Rust, Python)
